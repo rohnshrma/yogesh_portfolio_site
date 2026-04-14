@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yogesh Gandas | Data Analyst Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website of Yogesh Gandas, a beginner Data Analyst showcasing projects, skills, and contact details."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="#home">Yogesh</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#dashboard-showcase" class="nav-link">Dashboards</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Beginner Data Analyst Portfolio</p>
+            <h1>Yogesh</h1>
+            <p class="hero-role">Data Analyst</p>
+            <p class="hero-tagline">Turning data into actionable insights</p>
+            <p class="hero-text">
+              I build clear, practical data stories through analysis,
+              dashboards, and business-focused reporting.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-card reveal">
+            <div class="profile-card">
+              <div class="profile-badge">Open to Opportunities</div>
+              <h2>Data Analyst</h2>
+              <p>
+                Focused on transforming raw data into clean visuals, useful
+                findings, and confident decisions.
+              </p>
+              <div class="profile-skills">
+                <span>SQL</span>
+                <span>Python</span>
+                <span>Tableau</span>
+                <span>Power BI</span>
+                <span>Matplotlib</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">About</p>
+            <h2>Building a strong foundation in analytics</h2>
+          </div>
+          <div class="about-grid">
+            <article class="about-card reveal">
+              <h3>Introduction</h3>
+              <p>
+                I am a Data Analyst with a background in MA English and a
+                Diploma in Data Analytics with Python. I specialize in
+                extracting insights from data using SQL, Python, Tableau, and
+                Power BI.
+              </p>
+            </article>
+            <article class="about-card reveal">
+              <h3>Core Skills</h3>
+              <ul class="skill-list">
+                <li>SQL</li>
+                <li>Python</li>
+                <li>Tableau</li>
+                <li>Power BI</li>
+                <li>Matplotlib</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Projects</p>
+            <h2>Selected analytics work</h2>
+            <p>
+              A few projects that reflect my learning journey in dashboards,
+              querying, visualization, and insight generation.
+            </p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-meta">Tableau</div>
+              <h3>UPI Transactions Analysis</h3>
+              <p>
+                Built interactive dashboards to analyze transaction trends,
+                volume, and user behavior.
+              </p>
+              <span class="project-tools">Tools: Tableau</span>
+              <div class="project-actions">
+                <a
+                  class="project-link"
+                  href="#dashboard-showcase"
+                  data-dashboard-target="upi-transactions"
+                >
+                  View Dashboard
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-meta">SQL + Tableau</div>
+              <h3>Student Depression Analysis</h3>
+              <p>
+                Analyzed student mental health data to identify key factors
+                affecting depression.
+              </p>
+              <span class="project-tools">Tools: SQL + Tableau</span>
+              <div class="project-actions">
+                <a
+                  class="project-link"
+                  href="#dashboard-showcase"
+                  data-dashboard-target="student-depression"
+                >
+                  View Dashboard
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-meta">Python + SQL</div>
+              <h3>Voter Behavior Analysis</h3>
+              <p>
+                Explored voting patterns using data cleaning, analysis, and
+                visualization.
+              </p>
+              <span class="project-tools">Tools: Python + SQL</span>
+              <div class="project-actions">
+                <span class="project-note"
+                  >Dashboard link can be added later</span
+                >
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-meta">SQL + Python + Power BI</div>
+              <h3>E-Commerce Analysis</h3>
+              <p>Analyzed sales, customer behavior, and product performance.</p>
+              <span class="project-tools"
+                >Tools: SQL + Python + Matplotlib + Power BI</span
+              >
+              <div class="project-actions">
+                <a
+                  class="project-link"
+                  href="#dashboard-showcase"
+                  data-dashboard-target="ecommerce-analysis"
+                >
+                  View Dashboard
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-meta">End-to-End Analytics</div>
+              <h3>Industry Data Project</h3>
+              <p>
+                End-to-end data analysis project including data cleaning,
+                visualization, and reporting.
+              </p>
+              <span class="project-tools"
+                >Tools: SQL + Python + Matplotlib + Power BI</span
+              >
+              <div class="project-actions">
+                <a
+                  class="project-link"
+                  href="#dashboard-showcase"
+                  data-dashboard-target="industry-data-project"
+                >
+                  View Dashboard
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="dashboard-showcase">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Dashboards</p>
+            <h2>Interactive Power BI and Tableau showcase</h2>
+            <p>
+              This section is ready for live embeds. Replace the placeholder
+              links in <code>script.js</code> with your public Tableau or Power
+              BI URLs to make the dashboards interactive.
+            </p>
+          </div>
+
+          <article class="dashboard-card reveal">
+            <div class="dashboard-copy">
+              <span class="dashboard-platform" id="dashboard-platform"
+                >Tableau / Power BI</span
+              >
+              <h3 id="dashboard-title">
+                Choose a project to preview the dashboard
+              </h3>
+              <p id="dashboard-description">
+                Click any "View Dashboard" button in the Projects section to
+                load that project here.
+              </p>
+              <div class="dashboard-tools" id="dashboard-tools">
+                Tools: Tableau, Power BI
+              </div>
+              <div class="dashboard-actions">
+                <a
+                  class="btn btn-primary"
+                  id="dashboard-open-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open Full Dashboard
+                </a>
+              </div>
+            </div>
+
+            <div class="dashboard-frame-shell">
+              <div class="dashboard-placeholder" id="dashboard-placeholder">
+                Add your public dashboard URL in <code>script.js</code> to
+                enable live embedding here.
+              </div>
+              <iframe
+                id="dashboard-frame"
+                class="dashboard-frame"
+                title="Project dashboard preview"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Skills</p>
+            <h2>Tools I use to work with data</h2>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-header">
+                <h3>SQL</h3>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar"><span style="width: 85%"></span></div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-header">
+                <h3>Python</h3>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar"><span style="width: 80%"></span></div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-header">
+                <h3>Tableau</h3>
+                <span>88%</span>
+              </div>
+              <div class="progress-bar"><span style="width: 88%"></span></div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-header">
+                <h3>Power BI</h3>
+                <span>82%</span>
+              </div>
+              <div class="progress-bar"><span style="width: 82%"></span></div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-header">
+                <h3>Matplotlib</h3>
+                <span>75%</span>
+              </div>
+              <div class="progress-bar"><span style="width: 75%"></span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <div class="section-heading section-heading-left">
+              <p class="section-label">Contact</p>
+              <h2>Let’s connect</h2>
+            </div>
+            <p>
+              I’m interested in entry-level opportunities where I can apply
+              analytics skills to real business problems and keep learning.
+            </p>
+            <div class="contact-details">
+              <p><strong>Name:</strong> Yogesh Gandas</p>
+              <p>
+                <strong>Email:</strong>
+                <a href="mailto:yogeshda184@gmail.com">yogeshda184@gmail.com</a>
+              </p>
+              <p>
+                <strong>Phone:</strong> <a href="tel:8376001588">8376001588</a>
+              </p>
+            </div>
+          </div>
+
+          <form class="contact-form reveal">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Your email"
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message"
+            ></textarea>
+
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-note" id="form-note" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <p class="footer-name">Yogesh Gandas</p>
+          <p class="footer-copy">
+            &copy; <span id="year"></span> All rights reserved.
+          </p>
+        </div>
+        <div class="social-links">
+          <a
+            href="https://www.linkedin.com/in/yogesh-choudhary-6908ab32a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            aria-label="LinkedIn profile"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          <a
+            href="https://github.com/yogeshgandass"
+            aria-label="GitHub profile"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
