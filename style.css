@@ -483,10 +483,157 @@ code {
   padding: 2rem;
   text-align: center;
   color: var(--text-muted);
+  overflow: hidden;
 }
 
 .dashboard-placeholder.hidden {
   display: none;
+}
+
+/* Dashboard screenshot preview — sits directly in .dashboard-frame-shell */
+.dashboard-preview-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: calc(var(--radius-lg) - 6px);
+  cursor: zoom-in;
+  display: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-preview-img.visible {
+  display: block;
+}
+
+.dashboard-preview-img:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Carousel controls */
+.carousel-controls {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(217, 229, 244, 0.8);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  box-shadow: 0 4px 16px rgba(31, 58, 99, 0.12);
+}
+
+.carousel-controls.visible {
+  display: flex;
+}
+
+.carousel-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: none;
+  background: rgba(31, 111, 235, 0.1);
+  color: var(--primary-dark);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+  line-height: 1;
+}
+
+.carousel-btn:hover {
+  background: rgba(31, 111, 235, 0.22);
+  transform: scale(1.1);
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.carousel-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  border: none;
+  background: rgba(31, 111, 235, 0.25);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.carousel-dot.active {
+  background: var(--primary-color);
+  transform: scale(1.25);
+}
+
+/* Lightbox overlay */
+#lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(10, 15, 30, 0.92);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+#lightbox-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#lightbox-overlay img {
+  max-width: 92vw;
+  max-height: 88vh;
+  border-radius: var(--radius-md);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.6);
+  object-fit: contain;
+  transform: scale(0.93);
+  transition: transform 0.3s ease;
+}
+
+#lightbox-overlay.open img {
+  transform: scale(1);
+}
+
+#lightbox-close {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.1);
 }
 
 .skill-header {
