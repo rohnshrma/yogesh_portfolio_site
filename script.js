@@ -149,6 +149,13 @@ const showCarouselImage = (index) => {
   dashboardPreviewImg.onclick = () =>
     openLightbox(src, dashboardPreviewImg.alt);
 
+  // Keep "Open Full Dashboard" in sync with the visible slide
+  if (dashboardOpenLink && (!dashboardOpenLink.dataset.externalUrl || dashboardOpenLink.dataset.externalUrl === "#")) {
+    dashboardOpenLink.href = src;
+    dashboardOpenLink.target = "_blank";
+    dashboardOpenLink.rel = "noopener noreferrer";
+  }
+
   // Update dots
   const dots = carouselDotsEl.querySelectorAll(".carousel-dot");
   dots.forEach((d, i) => d.classList.toggle("active", i === index));
@@ -189,7 +196,12 @@ const updateDashboardShowcase = (dashboardKey) => {
   dashboardDescription.textContent = dashboard.description;
   dashboardTools.textContent = dashboard.tools;
   dashboardPlatform.textContent = dashboard.platform;
-  dashboardOpenLink.href = dashboard.openUrl || "#";
+  // Store the external URL so carousel sync knows whether to override it
+  const externalUrl = dashboard.openUrl && dashboard.openUrl !== "#" ? dashboard.openUrl : "";
+  dashboardOpenLink.dataset.externalUrl = externalUrl || "#";
+  dashboardOpenLink.href = externalUrl || "#";
+  dashboardOpenLink.target = externalUrl ? "_blank" : "_self";
+  dashboardOpenLink.rel = externalUrl ? "noopener noreferrer" : "";
 
   const hasLiveDashboard =
     Boolean(dashboard.embedUrl) && dashboard.embedUrl.trim() !== "";
